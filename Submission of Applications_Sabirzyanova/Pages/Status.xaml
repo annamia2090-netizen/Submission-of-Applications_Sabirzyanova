@@ -28,7 +28,7 @@
             <Label Content="(Формат документов должен быть PNG, JPEG или PDF, а максимальный размер каждого файла 5 МБ)" HorizontalAlignment="Left" Margin="20,262,0,0" VerticalAlignment="Top" Background="{x:Null}" FontSize="10" Foreground="Red"/>
             <TextBox Height="24" Margin="12,286,118,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top"/>
             <Button Content="Выбрать ..." HorizontalAlignment="Right" Margin="0,286,10,0" VerticalAlignment="Top" Width="100" Height="24"/>
-            <Button Content="Продолжить" HorizontalAlignment="Right" Margin="0,0,10,5" VerticalAlignment="Bottom" Width="150" Height="25"/>
+            <Button Content="Продолжить" HorizontalAlignment="Right" Margin="0,0,10,5" VerticalAlignment="Bottom" Width="150" Height="25" Click="NextButton_Click"/>
         </Grid>
     </Grid>
 </Page>

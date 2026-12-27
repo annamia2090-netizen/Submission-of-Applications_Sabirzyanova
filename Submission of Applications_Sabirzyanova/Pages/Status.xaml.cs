@@ -24,5 +24,9 @@ namespace Submission_of_Applications_Sabirzyanova.Pages
         {
             InitializeComponent();
         }
+        private void NextButton_Click(object sender, RoutedEventArgs e)
+        {
+            NavigationService?.Navigate(new Passport());
+        }
     }
 }
