@@ -23,6 +23,7 @@ namespace Submission_of_Applications_Sabirzyanova
         public MainWindow()
         {
             InitializeComponent();
+            frame.Navigate(new Pages.Statement());
         }
     }
 }
